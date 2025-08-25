@@ -1,0 +1,21 @@
+# Binaries & large files
+*.har
+*.mp4
+*.mov
+*.zip
+*.7z
+*.gz
+*.pcap
+*.burp
+*.sqlite
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets (avoid committing these)
+*.env
+.env*
+secrets.*
